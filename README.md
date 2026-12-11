@@ -18,6 +18,14 @@ A full-stack, enterprise-grade telecommunications and career management platform
 
 
 
+https://github.com/user-attachments/assets/9ae727a6-5e84-448d-9e0a-b513d051f487
+
+
+
+
+
+
+
 
 ### 🎬 Screen Recording Walkthrough
 [![OmniCareer Softphone & AI Voice Screening Demo](./images/demo-recording.gif)](./images/demo-recording.mp4)
