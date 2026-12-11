@@ -15,6 +15,10 @@ A full-stack, enterprise-grade telecommunications and career management platform
 ## 📽️ Demo & Screenshots
 
 
+
+
+
+
 ### 🎬 Screen Recording Walkthrough
 [![OmniCareer Softphone & AI Voice Screening Demo](./images/demo-recording.gif)](./images/demo-recording.mp4)
 *Watch the softphone initiate a SIP call, stream 16kHz PCM audio bidirectionally to Gemini Live, and extract candidate credentials in real time.*
